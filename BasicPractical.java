@@ -28,6 +28,19 @@ public class BasicPractical {
         first = second;
         second = swap;
         System.out.println("Values after swapping "+first+ "," +second);
+
+        // Swapping two numbers without using third variable
+
+        int mono = 20;
+        int di = 10;
+
+        System.out.println("Values before swapping "+mono+ "," +di);
+
+        mono =  mono + di;
+        di = mono - di;
+        mono = mono - di;
+
+        System.out.println("Values after swapping "+mono+ "," +di);        
     }
     
 }
