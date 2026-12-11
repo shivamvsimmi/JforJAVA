@@ -40,7 +40,7 @@ public class BasicPractical {
         di = mono - di;
         mono = mono - di;
 
-        System.out.println("Values after swapping "+mono+ "," +di);        
+        System.out.println("Values after swapping without 3rd variable" +mono+ "," +di);        
     }
     
 }
