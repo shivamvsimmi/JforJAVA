@@ -1,4 +1,4 @@
-package JforJAVA;
+package JforJAVA.Basics;
 public class firstcode {
     public static void main(String[] args) {
         System.out.println("This is my first JAVA code.");

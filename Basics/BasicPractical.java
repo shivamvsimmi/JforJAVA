@@ -1,4 +1,4 @@
-package JforJAVA;
+package JforJAVA.Basics;
 
 public class BasicPractical {
     public static void main(String[] args) {
