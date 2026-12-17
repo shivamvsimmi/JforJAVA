@@ -10,13 +10,13 @@ public class SwitchCase {
                 System.out.println("Value is 1");
                 break;
             case 2:
-                System.out.println("Value is 2");
+                System.out.println("Value is 2.");
                 break;
             case 3:
-                System.out.println("Value is 3");
+                System.out.println("Value is 3.");
                 break;
             default:
-                System.out.println("Out of the box");
+                System.out.println("Out of the box.");
                 break;
         }
     }
