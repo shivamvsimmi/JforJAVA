@@ -6,7 +6,8 @@ public class dowhileloop {
         do{
             System.out.print(i+" ");
             i++;
-        }while(i<=20);
+        }
+        while(i<=20);
     }
     
 }
